@@ -1,0 +1,25 @@
+{
+  "issueID": "008213245X00019430616",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 82,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式勅語）",
+  "issue": "第0号",
+  "date": "1943-06-16",
+  "speechRecord": [
+    {
+      "speechID": "008213245X00019430616_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　　開院式勅語\r\n昭和十八年六月十六日（水曜日）\r\n本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告く\r\n　朕か外征の師は萬難を排して隨處に勇戰奮鬪愈愈其の威武を發揚せり而して大東亞の建設日を逐ひて進み友邦との締盟は益益固きを加ふ朕深く之を欣ふ今や時局洵に重大なり宜しく億兆一心全力を盡して敵國の非望を破碎すへし朕は臣民の忠誠勇武に信倚し速に征戰の目的を達成せむことを期す\r\n　朕は國務大臣に命して特に時局に關し緊急なる追加豫算案及法律案を帝國議會に提出せしむ卿等克く朕か意を體し和衷審議以て協贊の任を竭さむことを望む",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/008213245X00019430616/0"
+    }
+  ]
+}

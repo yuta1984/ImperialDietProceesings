@@ -1,0 +1,25 @@
+{
+  "issueID": "008013244X00019420527",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 80,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式）",
+  "issue": "第0号",
+  "date": "1942-05-27",
+  "speechRecord": [
+    {
+      "speechID": "008013244X00019420527_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　開院式勅語\r\n昭和十七年五月二十七日（水曜日）\r\n本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告く\r\n　朕か外征の師は隨處に敵兵を撃破し要地を攻略し大に威武を中外に宣揚せり而して友邦との締盟は愈愈緊密を加ふ朕深く之を欣ふ\r\n　朕は臣民の忠誠勇武に信倚し速に征戰の目的を達成せむことを期す\r\n　朕は國務大臣に命して特に時局に關し緊急なる豫算案及法律案を帝國議會に提出せしむ卿等克く朕か意を體し和衷審議以て協贊の任を竭さむことを望む",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/008013244X00019420527/0"
+    }
+  ]
+}

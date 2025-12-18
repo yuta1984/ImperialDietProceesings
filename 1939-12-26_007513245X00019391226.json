@@ -1,0 +1,25 @@
+{
+  "issueID": "007513245X00019391226",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 75,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式勅語）",
+  "issue": "第0号",
+  "date": "1939-12-26",
+  "speechRecord": [
+    {
+      "speechID": "007513245X00019391226_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　　開院式勅語\r\n昭和十四年十二月二十六日（火曜日）\r\n本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告ぐ\r\n　帝國と締盟各國との交際は益益親厚を加ふ朕深く之を欣ぶ\r\n　朕が忠勇なる陸海軍人克く百艱を排し籌畫進攻其の宜きを得銃後の臣民齊しく奮つて奉公の誠を致すこと切なり\r\n　偶歐洲に禍亂勃發し世界の情勢複雜を極む宜く宇内の實情を審にし國力の充實を計り以て帝國の所信を貫き東亞安定の實を擧ぐるに遺憾なきを期すベし\r\n　朕は國務大臣に命じて昭和十五年度及臨時軍事費の豫算案を各般の法律案と共に帝國議會に提出せしむ卿等其れ克く時局の重大に稽へ和衷審議以て協贊の任を竭さんことを期せよ",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/007513245X00019391226/0"
+    }
+  ]
+}

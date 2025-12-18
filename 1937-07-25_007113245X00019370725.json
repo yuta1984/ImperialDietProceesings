@@ -1,0 +1,25 @@
+{
+  "issueID": "007113245X00019370725",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 71,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式勅語）",
+  "issue": "第0号",
+  "date": "1937-07-25",
+  "speechRecord": [
+    {
+      "speechID": "007113245X00019370725_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　帝國議會\r\n◎本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告く\r\n　朕は國務大臣に命して緊要なる追加豫算案及法律案を帝國議會に提出せしむ卿等克く朕か意を體し和衷審議以て協贊の任を竭さむことを望む",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/007113245X00019370725/0"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "issueID": "007013248X00019370331",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 70,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（詔書）",
+  "issue": "第0号",
+  "date": "1937-03-31",
+  "speechRecord": [
+    {
+      "speechID": "007013248X00019370331_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　詔書\r\n朕帝國憲法第七條に依り衆議院の解散を命す\r\n　御名　御璽\r\n　　昭和十二年三月三十一日\r\n　　　内閣總理大臣兼文部大臣　林銑十郎\r\n　　　農林大臣　山崎達之輔\r\n　　　遞信大臣　伯爵　兒玉秀雄\r\n　　　海軍大臣　米内光政\r\n　　　司法大臣　塩野季彦\r\n　　　商工大臣兼鐵道大臣　伍堂卓雄\r\n　　　内務大臣　河原田稼吉\r\n　　　大藏大臣兼拓務大臣　結城豊太郎\r\n　　　陸軍大臣　杉山元\r\n　　　外務大臣　佐藤尚武\r\n　　　　━━━━━━━━━━━━━\r\n朕帝國憲法第七條及第四十四條第二項に依り貴族院の停會を命す\r\n　御名　御璽\r\n　　昭和十二年三月三十一日\r\n　　　内閣總理大臣兼文部大臣　林銑十郎\r\n　　　農林大臣　山崎達之輔\r\n　　　遞信大臣　伯爵　兒玉秀雄\r\n　　　海軍大臣　米内光政\r\n　　　司法大臣　塩野季彦\r\n　　　商工大臣兼鐵道大臣　伍堂卓雄\r\n　　　内務大臣　河原田稼吉\r\n　　　大藏大臣兼拓務大臣　結城豊太郎\r\n　　　陸軍大臣　杉山元\r\n　　　外務大臣　佐藤尚武",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/007013248X00019370331/0"
+    }
+  ]
+}

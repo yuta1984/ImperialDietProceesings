@@ -1,0 +1,25 @@
+{
+  "issueID": "005913245X00019301226",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 59,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式勅語）",
+  "issue": "第0号",
+  "date": "1930-12-26",
+  "speechRecord": [
+    {
+      "speechID": "005913245X00019301226_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　開院式勅語\r\n　昭和五年十二月二十六日（金曜日）\r\n本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告く\r\n　帝國と締盟各國との交際は益益親厚を加ふ朕深く之を欣ふ\r\n　朕は國務大臣に命して昭和六年度豫算案及各般の法律案を帝國議會に提出せしむ卿等克く朕か意を體し和衷審議以て協贊の任を竭さむことを望む",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/005913245X00019301226/0"
+    }
+  ]
+}

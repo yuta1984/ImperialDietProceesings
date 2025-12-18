@@ -1,0 +1,25 @@
+{
+  "issueID": "007713245X00019411116",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 77,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式勅語）",
+  "issue": "第0号",
+  "date": "1941-11-16",
+  "speechRecord": [
+    {
+      "speechID": "007713245X00019411116_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　開院式勅語\r\n昭和十六年十一月十六日（日曜日）\r\n本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告く\r\n　朕は國務大臣に命して特に時局に關し緊急なる追加豫算案及法律案を帝國議會に提出せしむ卿等克く朕か意を體し和衷審議以て協贊の任を竭さむことを望む",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/007713245X00019411116/0"
+    }
+  ]
+}

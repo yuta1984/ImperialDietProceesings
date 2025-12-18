@@ -1,0 +1,25 @@
+{
+  "issueID": "007313245X00019371226",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 73,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式勅語）",
+  "issue": "第0号",
+  "date": "1937-12-26",
+  "speechRecord": [
+    {
+      "speechID": "007313245X00019371226_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　開院式勅語\r\n昭和十二年十二月二十六日（日曜日）\r\n本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告く\r\n　帝國と締盟各國との交際は益益親厚を加ふ朕深く之を欣ふ\r\n　朕か將兵は毎戰捷を奏し大いに勇武を中外に著はし而して朕か銃後の臣民亦克く協力一致して時艱に當れり\r\n　朕は擧國臣民の忠誠に倚信し速に終局の目的を達せむことを期す\r\n　朕は國務大臣に命して昭和十三年度及臨時軍事費の豫算案を各般の法律案と共に帝國議會に提出せしむ朕は卿等か時局の重大に稽へ和衷審議以て協贊の任を竭さむことを望む",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/007313245X00019371226/0"
+    }
+  ]
+}

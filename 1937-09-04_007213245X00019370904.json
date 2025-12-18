@@ -1,0 +1,25 @@
+{
+  "issueID": "007213245X00019370904",
+  "imageKind": "会議録",
+  "searchObject": 0,
+  "session": 72,
+  "nameOfHouse": "衆議院",
+  "nameOfMeeting": "本会議（開院式勅語）",
+  "issue": "第0号",
+  "date": "1937-09-04",
+  "speechRecord": [
+    {
+      "speechID": "007213245X00019370904_000",
+      "speechOrder": 0,
+      "speaker": "会議録情報",
+      "speakerYomi": null,
+      "speakerGroup": null,
+      "speakerPosition": null,
+      "speakerElection": null,
+      "officeTerm": null,
+      "speech": "　　開院式勅語\r\n昭和十二年九月四日（土曜日）\r\n本日帝國議會開院式勅語左の如し\r\n　朕茲に帝國議會開院の式を行ひ貴族院及衆議院の各員に告く\r\n　帝國と中華民國との提攜協力に依り東亞の安定を確保し以て共榮の實を擧くるは是れ朕か夙夜軫念措かさる所なり中華民國深く帝國の眞意を解せす濫に事を構へ遂に今次の事變を見るに至る朕之を憾とす今や朕か軍人は百艱を排して其の忠勇を致しつつあり是れ一に中華民國の反省を促し速に東亞の平和を確立せむとするに外ならす\r\n　朕は帝國臣民か今日の時局に鑑み忠誠公に奉し和協心を一にし贊襄以て所期の目的を達成せむことを望む\r\n　朕は國務大臣に命して特に時局に關し緊急なる追加豫算案及法律案を帝國議會に提出せしむ卿等克く朕か意を體し和衷協贊の任を竭さむことを努めよ",
+      "startPage": 1,
+      "speechURL": "https://teikokugikai-i.ndl.go.jp/txt/007213245X00019370904/0"
+    }
+  ]
+}
